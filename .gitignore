@@ -1,0 +1,13 @@
+# Ignore virtual environment
+env/
+
+# Ignore output folder for detected images
+detected_qr/
+
+# Ignore Python cache files
+*.pyc
+__pycache__/
+
+# Optional: system files
+.DS_Store
+Thumbs.db
